@@ -6,22 +6,30 @@ A curated[^curation_details] list of awesome resources on assisted reproductive 
 
 [^definition_art]: (from Wikipedia, see citation at the bottom) **Assisted reproductive technology** (**ART**) includes medical procedures used primarily to address [infertility](https://en.wikipedia.org/wiki/Infertility 'Infertility'). It mainly involves handling [oocytes](https://en.wikipedia.org/wiki/Oocyte 'Oocyte') (eggs) or [embryos](https://en.wikipedia.org/wiki/Embryo 'Embryo') outside the body. ART procedures include in vitro fertilization (IVF), [intracytoplasmic sperm injection](https://en.wikipedia.org/wiki/Intracytoplasmic_sperm_injection 'Intracytoplasmic sperm injection') (ICSI), [cryopreservation](https://en.wikipedia.org/wiki/Cryopreservation 'Cryopreservation') of gametes and embryos, and [gestational surrogacy](https://en.wikipedia.org/wiki/Surrogacy 'Surrogacy'). The first successful birth from IVF, [Louise Brown](https://en.wikipedia.org/wiki/Louise_Brown 'Louise Brown'), occurred in 1978 through the work of [Robert Edwards](https://en.wikipedia.org/wiki/Robert_Edwards_(physiologist) 'Robert Edwards') and [Patrick Steptoe](https://en.wikipedia.org/wiki/Patrick_Steptoe 'Patrick Steptoe'); more than twelve million ART babies have since been born. ART is the clinical substrate on which reproductive genetic technologies operate. CITATION: Wikipedia contributors. "Assisted reproductive technology." Wikipedia. Accessed June 17, 2026. <https://en.wikipedia.org/wiki/Assisted_reproductive_technology>.
 
-[^curation_details]: This list follows specific scoping guidelines. **Software & Lab Technology** covers time-lapse imaging, AI embryo assessment, electronic witnessing, and laboratory automation. **Databases & Registries** lists national and international ART outcome registries. **Clinical Guidelines & Standards** covers professional practice and laboratory standards. **Organizations & Societies** lists the bodies governing and advancing the field. **Journals & Publications** covers leading reproductive-medicine venues. **Educational Resources** covers patient-facing and professional materials. Embryo genetic testing is covered by awesome-preimplantation-genetic-diagnosis; stem-cell-derived gametes by awesome-in-vitro-gametogenesis; genetic applications by awesome-reprogenetics.
+[^curation_details]: This list follows specific scoping guidelines. **Software & Lab Technology** covers time-lapse imaging, AI embryo assessment, electronic witnessing, and laboratory automation. **Databases & Registries** lists national and international ART outcome registries. **Guidelines** covers professional practice and laboratory standards. **Organizations & Societies** lists the bodies governing and advancing the field. **Journals** covers leading reproductive-medicine venues. **Education** covers patient-facing and professional materials. Embryo genetic testing is covered by awesome-preimplantation-genetic-diagnosis; stem-cell-derived gametes by awesome-in-vitro-gametogenesis; genetic applications by awesome-reprogenetics.
 
 [^image_attribution]: Image via Wikimedia Commons (Public domain). Source: <https://commons.wikimedia.org/wiki/File:Icsi.JPG>.
 
 ## Contents
 
-- [Software & Tools](#software--tools)
-- [Databases & Data Repositories](#databases--data-repositories)
-- [Clinical Guidelines & Standards](#clinical-guidelines--standards)
-- [Research Organizations & Institutes](#research-organizations--institutes)
-- [Journals & Publications](#journals--publications)
-- [Educational Resources](#educational-resources)
+- [Datasets](#datasets)
+- [Software](#software)
+- [Guidelines](#guidelines)
+- [Organizations](#organizations)
+- [Journals](#journals)
+- [Education](#education)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Code of Conduct](#code-of-conduct)
 
-## Software & Tools
+## Datasets
+
+- [CDC ART Surveillance (NASS)](https://www.cdc.gov/art/php/nass/index.html)[^art-cdc-art-surveillance-nass] - US National ART Surveillance System with clinic- and cycle-level success rates.
+- [SART CORS](https://www.sart.org/) - Society for Assisted Reproductive Technology Clinic Outcome Reporting System (US).
+- [HFEA Register](https://www.hfea.gov.uk/) - UK regulator holding the world's longest-running ART register; dashboards plus research access.
+- [ESHRE European IVF Monitoring (EIM)](https://www.eshre.eu/Data-collection-and-research/Consortia/EIM) - Pan-European collection of ART activity and outcomes.
+- [ICMART](https://www.icmartivf.org/) - International Committee Monitoring ART; compiles global ART data.
+
+## Software
 
 - [Vitrolife (EmbryoScope / iDAScore)](https://www.vitrolife.com/)[^art-note-4] - Time-lapse incubators and the iDAScore AI model for embryo viability assessment.
 - [Fairtility (CHLOE)](https://www.fairtility.com/) - AI decision-support platform analyzing time-lapse embryo data.
@@ -31,15 +39,7 @@ A curated[^curation_details] list of awesome resources on assisted reproductive 
 - [Annotated blastocyst dataset (Kromp et al. 2023)](https://www.nature.com/articles/s41597-023-02182-3) - Open benchmark dataset of annotated blastocyst images for embryo-assessment ML.
 - [Time-lapse embryo dataset (Gomez et al. 2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9120221/) - Open time-lapse video dataset with annotated morphokinetic events.
 
-## Databases & Data Repositories
-
-- [CDC ART Surveillance (NASS)](https://www.cdc.gov/art/php/nass/index.html)[^art-cdc-art-surveillance-nass] - US National ART Surveillance System with clinic- and cycle-level success rates.
-- [SART CORS](https://www.sart.org/) - Society for Assisted Reproductive Technology Clinic Outcome Reporting System (US).
-- [HFEA Register](https://www.hfea.gov.uk/) - UK regulator holding the world's longest-running ART register; dashboards plus research access.
-- [ESHRE European IVF Monitoring (EIM)](https://www.eshre.eu/Data-collection-and-research/Consortia/EIM) - Pan-European collection of ART activity and outcomes.
-- [ICMART](https://www.icmartivf.org/) - International Committee Monitoring ART; compiles global ART data.
-
-## Clinical Guidelines & Standards
+## Guidelines
 
 - [ASRM Practice Committee Documents](https://www.asrm.org/practice-guidance/practice-committee-documents/) - US practice guidelines and committee opinions spanning ART procedures and ethics.
 - [ESHRE Guidelines](https://www.eshre.eu/Guidelines-and-Legal) - European best-practice guidelines across reproductive medicine and embryology.
@@ -47,14 +47,14 @@ A curated[^curation_details] list of awesome resources on assisted reproductive 
 - [NICE Fertility Problems Guideline (CG156)](https://www.nice.org.uk/guidance/cg156) - UK national guidance on the assessment and treatment of fertility problems.
 - [WHO — Infertility](https://www.who.int/news-room/fact-sheets/detail/infertility) - World Health Organization overview of infertility prevalence and care.
 
-## Research Organizations & Institutes
+## Organizations
 
 - [ASRM (American Society for Reproductive Medicine)](https://www.asrm.org/)[^art-asrm-american-society-for-reproductive-medicine] - Leading US professional society for reproductive medicine.
 - [ESHRE (European Society of Human Reproduction and Embryology)](https://www.eshre.eu/) - The major European reproductive-medicine and embryology society.
 - [Alpha Scientists in Reproductive Medicine](https://www.alphascientists.com/) - International society of clinical embryologists; co-author of the Istanbul consensus.
 - [RESOLVE: The National Infertility Association](https://resolve.org/) - US patient-advocacy and support organization.
 
-## Journals & Publications
+## Journals
 
 - [Fertility and Sterility](https://www.fertstert.org/) - ASRM's flagship reproductive-medicine journal.
 - [Human Reproduction](https://academic.oup.com/humrep) - ESHRE's leading journal for reproductive biology and medicine.
@@ -63,7 +63,7 @@ A curated[^curation_details] list of awesome resources on assisted reproductive 
 - [Journal of Assisted Reproduction and Genetics](https://link.springer.com/journal/10815) - Cross-cutting venue spanning ART and reproductive genetics.
 - [Fertility and Sterility Reports](https://www.fertstertreports.org/) - Open-access companion to Fertility and Sterility.
 
-## Educational Resources
+## Education
 
 - [ASRM ReproductiveFacts.org](https://www.reproductivefacts.org/) - ASRM's patient-facing education portal on fertility and ART.
 - [ESHRE Education & Training](https://www.eshre.eu/Education) - Courses, campus workshops, and certification in reproductive medicine and embryology.
