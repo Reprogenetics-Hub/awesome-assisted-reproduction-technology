@@ -11,9 +11,7 @@ permissions:
   contents: read
   issues: write
 
-# thin caller: delegates the dead-link scan and issue creation to the
-# canonical reusable workflow in O957/awehelper. the schedule lives here
-# because reusable workflows cannot be triggered by `schedule`.
+
 
 jobs:
   linkcheck:
